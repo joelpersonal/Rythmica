@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Audio & Visuals</title>
+  <style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: lightslategrey;
+  color: #333;
+  line-height: 1.6;
+}
+
+.banner {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 1.2rem;
+}
+
+.audio-section, .video-section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.audio-section h2, .video-section h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.audio-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.audio-card p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%; 
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+  <header class="banner">
+    <h1>Rythmica – Audio & Visuals</h1>
+    <p>Feel the Sound. Watch the Story.</p>
+  </header>
+
+  <section class="audio-section">
+    <h2>🎵 Featured Audio Tracks</h2>
+
+    <div class="audio-card">
+      <p>Peaceful Piano Melody</p>
+      <audio controls>
+        <source src="./audios/keyboardaud.mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+
+    <div class="audio-card">
+      <p>Trumpets</p>
+      <audio controls>
+        <source src="./audios/trumpet.mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+
+     <div class="audio-card">
+      <p>Drums</p>
+      <audio controls>
+        <source src="./audios/drums.mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+     <div class="audio-card">
+      <p>Strings</p>
+      <audio controls>
+        <source src="./audios/violin.mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+     <div class="audio-card">
+      <p>Bass</p>
+      <audio controls>
+        <source src="./audios/bass.mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+  </section>
+
+  <section class="video-section">
+    <h2>🎬 Visual Showcase</h2>
+    <div class="video-wrapper">
+      <iframe 
+        src="https://www.youtube.com/embed/HxMLh1KUAhE?si=UAFyaRNagXEu2Ydd" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+     <section class="video-section">
+    <h2>🎬 Visual Showcase</h2>
+    <div class="video-wrapper">
+      <iframe 
+        src="https://www.youtube.com/embed/et9hU7QMDYU?si=OXAYQkWdFFlFL1U6"  
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Rythmica Musical Instruments,Coimbatore</p>
+  </footer>
+
+</body>
+</html>

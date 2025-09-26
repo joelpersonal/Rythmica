@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proffessional Audio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">">
+</head>
+<style>
+  .back-btn {
+  text-decoration: none;
+  font-size: 50px;
+  color: black;
+  padding: 8px;
+  display: inline-block;
+  margin-right: 2500px;
+}
+.bgv{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; 
+  z-index: -1; 
+}
+.bgv video {
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  opacity: 80%;
+}
+.content {
+  position: relative;
+  z-index: 1; 
+  color: white; 
+  text-align: center;
+  padding: 50px;
+}
+header{
+  height: 140px;
+  background-color: transparent;
+}
+.h1{
+  text-align: center;
+  font-size: 50px;
+}
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #222;
+    }
+
+    .products-container {
+      display: grid;
+      gap: 30px;
+      grid-template-columns: repeat(3, 1fr);
+
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      /* overflow: hidden; */
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 15px;
+    }
+
+    .product-info h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .product-info p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .buy-btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background-color: blue;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .buy-btn:hover {
+      background-color: #388e3c;
+    }
+
+    @media (max-width: 600px) {
+      .product-card img {
+        height: 180px;
+      }
+    }
+    footer{
+      height: 155px;
+      background-color: black;
+    }
+</style>
+<header>
+  <div class="content">
+    <a href="./index.html" class="back-btn">&#8592;</a>
+    </div>
+    <h1 class="h1" style="margin-top: -130px;">Professional Audio</h1>
+</header>
+<body>
+    <div class="bgv">
+    <video src="./videos/avid.mp4" autoplay muted loop></video>
+</div>
+<div class="content">
+    <h1>Audio Products – Rythmica</h1>
+
+  <div class="products-container">
+
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/61pAsATM12L._AC_UY327_FMwebp_QL65_.jpg" alt="Studio Headphones">
+      <div class="product-info">
+        <h2>Studio Monitor Headphones</h2>
+        <p>Clear, balanced sound for mixing and monitoring.</p>
+        <a class="buy-btn" href="https://www.amazon.in/CLAW-SM50-Professional-Monitoring-PRO/dp/B0CJV5QNWZ/ref=sr_1_1_sspa?crid=2HRRYUHIXTQRT&dib=eyJ2IjoiMSJ9.DLlVt7ajacT7Lh4WUQSNV-oWQ6t_p3RFPyJevPORStGOhvuDwwKPeh5RjsBP_dshO8Q_pkGGyHwH8A2h3wjFZZ0GE7MMYwZhYzq23fIZJSkEFefRaPO-sHUMGnH5Hqg4THHz5LCv8XNniaIVCPqIGdch94UtLE9tpFxnW8qypCqyokEmg0I_w5uSkh47ghEdav7Fj0KinFq6FQ-t53P89qTEa8ovSRxkiW3SG-cXujI.Fb7mtLXpSl4lSjaTE1iNhG6LQ3VhiATlbEHO5Cf81t8&dib_tag=se&keywords=studio%2Bmonitor%2Bheadphones&qid=1749788662&sprefix=studio%2Bmoni%2Caps%2C399&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1" target="_blank">Buy Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/717c0MDwl-L._AC_UL480_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>USB Audio Interface</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/MAONO-Streaming-Microphone-Interface-NEO/dp/B0D1Y8S9WF/ref=sr_1_3_sspa?crid=2FR7AX7UHNUAW&dib=eyJ2IjoiMSJ9.D6G_kF3VFgI5BfGmDDOirqVcY1GJm_zM6Fy1YJSUplgHnR78bo_FB3qBNPPg528TWAoCmQqodhK1txDX9CRxua_x7KkNEXOx3lILK0JrscKDTLVRsOP3fsQhEV4OQvGyY7B7_Qp6QxmucuZgINiLA_VkxplYHz_6_9PqWr_KvfVfDEZl27jiviRD-2fwMLmN5qSMGZOJStBKPBJs8r7OpNVHd7dbSpgwTi1qW-gswhROwqBnjsGZAUnG-csKhPxtcNNR68LMgA2MXFEIhi56Jdw0X9QcoUDDRd8JDkXJLiM.xM_0VYXPnnkQgoM4ubtOYxbp1njdApHCuF9F5zkgJUA&dib_tag=se&keywords=usb%2Baudio%2Binterface%2Bfor%2Bpc&qid=1749788906&sprefix=usb%2Ba%2Caps%2C466&sr=8-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1" target="_blank">Buy Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/61SXN9KMjIL._AC_UL480_FMwebp_QL65_.jpg" alt="Condenser Microphone">
+      <div class="product-info">
+        <h2>Condenser Mic Kit</h2>
+        <p>Perfect for vocals, podcasts & home studios.</p>
+        <a class="buy-btn" href="https://www.amazon.in/Maono-AU-A04-Condenser-Microphone-Black/dp/B07JHDKXK4/ref=sr_1_2_sspa?crid=2M1HVHKFWS8OD&dib=eyJ2IjoiMSJ9.1GpKL_v51iNu3nu9SJZ0T2LgnGeZsuDKMYMknMwj-vEm8tmrWhGOoFjR97WkWyFy0J_Sw8Vwp2kMzijFslTLn6kY28xox9mKupY3PuaVcAE0BSuoBspkzAlKIMWYpreMCjA2JPiRJgn51GNhVBjLiVC8UDlV6PfpyVKJO0hTl4mcfO04Iu6sGg4tx2b5jWvUWqt7byJNTRc0yGpXY9AirZzZgcIzCZ46Zuo1nGWP7VQjPCjoa1lB7dyc77dPTVooW8F6r4pjJeUOqM4Fokn5tojZb7ue-eg-0QRC7XQZMF0.8Ds6vPumPUqjQhKwJsermiUZ-prQUr5Yigkcev0tNvU&dib_tag=se&keywords=condenser%2Bmic%2Bkit&qid=1749789037&sprefix=Condenser%2Bmic%2Bki%2Caps%2C376&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1" target="_blank">Buy Now</a>
+      </div>
+  </div>
+
+   <div class="product-card">
+      <img src="	https://m.media-amazon.com/images/I/51Oyw7ZrF3L._AC_UL480_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>Professional Mic</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/Audio-Array-Microphone-Podcasting-AM-C1/dp/B0B4DPX2J2/ref=sr_1_5?crid=31NWSDALPN40N&dib=eyJ2IjoiMSJ9.d08Y9xfZrxLKcZMsLL5IDyGtxCYrlld33x9gUSuEANUcNw7cd1nzjqTEcHxio0bBgYDD0MEdEtyqyG2GKNRWitQdSs4D_RNuJs0tyCYSscgG1BUpTKLjWKYF0VflOdrk03nCb5u1jF8ocfLcwrpXFVgzJxsQ4muGiqH198lcGAy-MA-kmYcyiENsjmxqLhiZ-RJi_9uOY8UQxIEh3xQYPg4W6NHC8zCcVLRbVvv3TcwlarGGaYXOGS70iTuGSg128pH0p-ZBcCoOKqmtLscLNVBQwu1XCtLdNJ3cX5-3EmI.j1-DjSQg2A9iqx9eVpCRGtHtgFcJcQOSUyMy0Ha3RLo&dib_tag=se&keywords=professional+microphone&qid=1749789324&sprefix=profess%2Caps%2C508&sr=8-5" target="_blank">Buy Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/91+udaNBWaL._AC_UL480_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>Marshall Woburn III</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/dp/B07QR6Z1JB" target="_blank">Buy Now</a>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="	https://m.media-amazon.com/images/I/51KMrK5fYML._AC_UY327_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>7HZ Salnotes Zero Mecha Edition in-Ear Monitors</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/Mecha-Composite-Detachable-Leatherette-Red/dp/B0BPP5V6XJ/ref=sr_1_2_sspa?crid=1KOYY7ICVA2N2&dib=eyJ2IjoiMSJ9.PJeDWspStIfTAtVukyO0jWuSDN_lU8zdMaOWK5e5h64P8cB8gKoxiHH-4PzUddW63WgWQCpbPLT4PPlVL1INomEcJDFgYPLSoy493EDkk6HNFRrrExuTGMU2032NC4yoGjLH_R7FBE7AnBhk3jl-LRMFnZafHI2jS5M0xDHrqQMAsXqnWACkDFGk0nHBC2P_P12pV_WH86c3NmFpPex3hq1rlEQkDrKnTltKUq87oxs.2JW4F3Ry4EvOH_U6LeRxSCWmG7aKHb4D6tDgOV8gjA0&dib_tag=se&keywords=in%2Bear%2Bmonitor&qid=1749789490&sprefix=in%2Bear%2Caps%2C390&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1" target="_blank">Buy Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/51i0+aZnorL._AC_UY327_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>KZ EDX Pro IEM Earphone, HiFi Stereo Special Dual Magnetic Circuit Dynamic Driver Resin Inlay Metal Process in-Ear Monitors Earbuds with 5N OFC 2Pin Detachable Cable, Cyan</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/dp/B07QR6Z1JB" target="_blank">Buy Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/51WzxKjtG+L._AC_UY327_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>Concept Kart KZ EDX Pro IEM Earphone, Dual Magnetic Dynamic Driver, Ergonomic Fit, Balanced Sound with Punchy Bass, 5N OFC 2Pin Detachable Cable, 3.5mm Compatible</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/Earphone-Magnetic-Detachable-Leatherette-White/dp/B0BKQTRCQV/ref=sr_1_8?crid=1KOYY7ICVA2N2&dib=eyJ2IjoiMSJ9.PJeDWspStIfTAtVukyO0jWuSDN_lU8zdMaOWK5e5h64P8cB8gKoxiHH-4PzUddW63WgWQCpbPLT4PPlVL1INomEcJDFgYPLSoy493EDkk6HNFRrrExuTGMU2032NC4yoGjLH_R7FBE7AnBhk3jl-LRMFnZafHI2jS5M0xDHrqQMAsXqnWACkDFGk0nHBC2P_P12pV_WH86c3NmFpPex3hq1rlEQkDrKnTltKUq87oxs.2JW4F3Ry4EvOH_U6LeRxSCWmG7aKHb4D6tDgOV8gjA0&dib_tag=se&keywords=in%2Bear%2Bmonitor&qid=1749789490&sprefix=in%2Bear%2Caps%2C390&sr=8-8&th=1" target="_blank">Buy Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/91+udaNBWaL._AC_UY327_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>Marshall Woburn III Wired Connectivity Home Speaker with HDMI Input, Bluetooth 5.2 & RCA or 3.5mm Input - Black</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/Marshall-Woburn-Wireless-Bluetooth-Speaker/dp/B09GYQVJ3F/ref=sr_1_8?crid=397A6V9V3HQLT&dib=eyJ2IjoiMSJ9.9zypbf5U7Z7Eo3oE-PJAjFi9h27ESkScRn6YUbQtl0seB_puc5oYNx7C5rvZJR92hewlATbXeQs-1qWOo5ZE4jJJ6TY-ZG1DZ5b_J7zbHmrliReEGwTrJkK8RF18uCypdPkOJ-QYoG-40R_3a_Cg1sG4k270le9gllx7HSbSRcv8f8UjzitQpBv2ZNQywawjmdUnz9NS9eJ35781uYALJLlqecYbCLruNS_mj2qevP4.x55ioPUI3uMGOV7GUzKvXVLe2-cg9x8R5Iec-LGX8Ag&dib_tag=se&keywords=marshall%2Bspeakers&nsdOptOutParam=true&qid=1749790038&sprefix=marshall%2Bspeaker%2Caps%2C464&sr=8-8&th=1" target="_blank">Buy Now</a>
+      </div>
+    </div>
+    
+    <div class="product-card">
+      <img src="	https://m.media-amazon.com/images/I/71ZOQ3pNO7L._AC_UL480_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>Kadence 20-Watt Guitar Amplifier - Versatile and Dynamic Amp for Electric and semi Acoustics Guitars - Robust Construction, Clean and Overdrive Channels, Onboard Effects, and Adjustable EQ</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/Kadence-High-Performance-20-Watt-Guitar-Amplifier/dp/B0C7H8DJYG/ref=sr_1_1_sspa?crid=1YSALIOZJ4TMH&dib=eyJ2IjoiMSJ9._dtUi8svd9GPmiEpb-48IkcxHVanXz-4jwCJm_aVaDN76bFttRXz95IS-JZx_YdU6WezkRxkxvvvEwI0xD6lMjYtvdUJey2Z1GW-jy0D7CeNm2fOnowsQnu42LQQ-KS86M_Rl4P3xPC79lm-JbgFiQ7kcF73Um46_8nAEWD1y9hBzxgR04tFe7zwsYH57gYOEgqG_h4cBHQy6UUooFmSGoaMUR0Z8r_vNl_16bRD_3UBFjHtSb6LdGFlQKyq5RRgUSKCRmOE_VQPJCiTk1e7VAruPLeqmI8EtxXrl-txiFI.UksypNC1ExbdKe4GLipQId0tXWqpE32V1nwBBo80n6w&dib_tag=se&keywords=bass+amplifier&qid=1749790491&s=musical-instruments&sprefix=bass+%2Cmi%2C363&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1" target="_blank">Buy Now</a>
+      </div>
+    </div>
+    
+    <div class="product-card">
+      <img src="	https://m.media-amazon.com/images/I/71M5U700BGL._AC_UL480_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>SONICAKE QME-10BK Pocket Master-Multi Effects Guitar Pedal with 9 Effects Modules 100 Drum Rhythms and Looper 100 Presets 20 Amp/Cab Electric Guitar Effects Processor OTG USB Audio Interface BT</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/SONICAKE-QME-10BK-Master-Multi-Processor-Interface/dp/B0DPKCZ6N4/ref=sr_1_2?crid=10V6O6NBTWEAO&dib=eyJ2IjoiMSJ9.PF5NMzA7AFbz0YMzQY-6I026X7Mdx2qdUsdJM6weqzSFdsRL8-n6x7Shke70CKVvP4IS4I5SXOxZWIr7l4sfRWDo5yM6s6TPx8eZcWPUjAI1iG3zanuoYj-mbPq2bR0oIZEmhlAbX328fab0Xi644vkxvX6Nc1n_MQN3D7iSpFyTQdp9Jr7OOTPKui4whvePtx81rEz1sUS28RAp5HWyPGpY4U7goalkIcdsLrCV94G1RpWv5U09wDgDdbADaAJQY73Yk1K-OQ6KYeWd9FQn-2qUKEXDHbBLDUwmntlE7Hs.fnixQEEMU16AvIWlucdRmcZ8_gmpuan1wszlfG6LHIk&dib_tag=se&keywords=guitar+processor&qid=1749790141&sprefix=guitar+proc%2Caps%2C361&sr=8-2" target="_blank">Buy Now</a>
+      </div>
+    </div>
+    
+    <div class="product-card">
+      <img src="	https://m.media-amazon.com/images/I/615aZiC6DqL._AC_UL480_FMwebp_QL65_.jpg" alt="Audio Interface">
+      <div class="product-info">
+        <h2>MAONO Audio Interface for Recording Studio: Audio Mixer with 24-bit/192kHz Routing Software, LOOPBACK ASIO Driver for Recording Music, Home-Studio, Podcast Setup, Guitar, DAW(PS22 Lite Black)</h2>
+        <p>Connect your mic and instruments to your computer.</p>
+        <a class="buy-btn" href="https://www.amazon.in/MAONO-Audio-Interface-Recording-Studio/dp/B0F18B2HVH/ref=sxin_15_pa_sp_search_thematic_sspa?content-id=amzn1.sym.739e670d-dfb3-4be0-9815-d8c5c0372e07%3Aamzn1.sym.739e670d-dfb3-4be0-9815-d8c5c0372e07&crid=3KZXCTQ4H1SDO&cv_ct_cx=professional%2Baudio&keywords=professional%2Baudio&pd_rd_i=B0F18B2HVH&pd_rd_r=fb86d709-6caa-4479-aba5-ae79a58d6ee7&pd_rd_w=xMEqK&pd_rd_wg=v1QlO&pf_rd_p=739e670d-dfb3-4be0-9815-d8c5c0372e07&pf_rd_r=XZH86NKEJ660MFRGSANJ&qid=1749790351&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=professsional%2Baudio%2Caps%2C389&sr=1-2-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&th=1" target="_blank">Buy Now</a>
+      </div>
+    </div>
+</div>
+<br><br>
+<nav aria-label="...">
+  <ul class="pagination">
+    <li class="page-item disabled">
+      <a class="page-link" href="./home.html" tabindex="-1">Previous</a>
+    </li>
+    <li class="page-item"><a class="page-link" href="#">1</a></li>
+    <li class="page-item active">
+      <a class="page-link" href="./prof.html">2 <span class="sr-only">(current)</span></a>
+    </li>
+    <li class="page-item"><a class="page-link" href="./av.html">3</a></li>
+    <li class="page-item">
+      <a class="page-link" href="#">Next</a>
+    </li>
+  </ul>
+</nav>
+<footer>
+<p>&copy; 2025 Rythmica_Musicals,All rights reserved.</p>
+</footer>
+</body>
+</html>
